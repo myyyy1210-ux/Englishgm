@@ -1,0 +1,7 @@
+{
+  "name": "EnglishGM",
+  "description": "An academic-style English learning platform for B1 level students, combining structured modules with gamified practice and AI-powered feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
